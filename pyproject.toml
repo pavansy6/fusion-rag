@@ -1,0 +1,26 @@
+[project]
+name = "fusion-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb",
+    "fastapi",
+    "langchain",
+    "langchain-community",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-groq",
+    "langchain-huggingface",
+    "pydantic",
+    "pydantic-settings",
+    "pypdf",
+    "python-docx",
+    "python-multipart",
+    "rank-bm25",
+    "sentence-transformers",
+    "streamlit",
+    "tiktoken",
+    "uvicorn",
+]

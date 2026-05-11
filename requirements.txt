@@ -1,0 +1,23 @@
+fastapi==0.109.2
+uvicorn==0.27.1
+streamlit==1.31.1
+python-multipart==0.0.9
+pydantic
+pydantic-settings
+
+# RAG & ML
+langchain
+langchain-community
+langchain-core
+sentence-transformers==2.3.1
+chromadb
+rank_bm25==0.2.2
+tiktoken==0.5.2
+
+# Document parsing
+pypdf==4.0.1
+python-docx==1.1.0
+
+# LLM Providers
+openai==1.12.0
+groq==0.4.1
